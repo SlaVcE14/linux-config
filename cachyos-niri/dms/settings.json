@@ -76,7 +76,24 @@
           "separator": "separate"
         },
         "notificationButton",
-        "battery",
+        {
+          "id": "battery",
+          "enabled": true,
+          "showBatteryPercent": true,
+          "batteryDevices": [
+            {
+              "id": "system",
+              "on": true,
+              "lowOnly": false
+            }
+          ],
+          "showBatteryPercentOnlyOnBattery": false,
+          "showBatteryTime": false,
+          "showBatteryPowerCharging": false,
+          "showBatteryPowerDischarging": false,
+          "batteryStyle": "solid",
+          "batteryDirection": "horizontal"
+        },
         {
           "id": "controlCenterButton",
           "enabled": true,
@@ -92,10 +109,10 @@
       ],
       "spacing": 4,
       "innerPadding": 2,
-      "barInsetPadding": -1,
+      "barInsetPadding": 4,
       "barLengthPadding": 0,
       "barLengthMode": "full",
-      "barLengthPercent": 80,
+      "barLengthPercent": 90,
       "bottomGap": 0,
       "attachToScreenEdge": false,
       "followInterfaceStyle": true,
@@ -106,18 +123,18 @@
       "widgetTransparency": 1,
       "squareCorners": false,
       "noBackground": false,
-      "widgetStyle": "pills",
+      "widgetStyle": "segments",
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
       "widgetPadding": 8,
       "batteryColorMode": "lowcharging",
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
-      "gothCornerRadiusValue": 12,
+      "gothCornerRadiusValue": 32,
       "connectedPopouts": false,
       "borderEnabled": false,
       "borderColor": "surfaceText",
-      "borderOpacity": 1,
+      "borderOpacity": 0.47,
       "borderThickness": 1,
       "widgetOutlineEnabled": false,
       "widgetOutlineColor": "primary",
@@ -161,7 +178,8 @@
       "islandFloating": false,
       "islandPlacement": "free",
       "islandRouteMedia": "island",
-      "islandRoutePowerMenu": "follow"
+      "islandRoutePowerMenu": "follow",
+      "island": false
     },
     {
       "id": "dot1798492056128",
@@ -310,10 +328,10 @@
     }
   ],
   "osdAlwaysShowValue": true,
-  "osdMediaPlaybackEnabled": false,
+  "osdMediaPlaybackEnabled": true,
   "currentThemeName": "dynamic",
   "currentThemeCategory": "dynamic",
-  "matugenSpec": "2021",
+  "matugenSpec": "2025",
   "lockScreenWidgetInstances": [
     {
       "id": "lock_clock",
@@ -952,19 +970,13 @@
   },
   "lockScreenBlurInactiveBackground": true,
   "lockScreenBlurStrength": 0,
-  "lockScreenWallpaperPath": "/mnt/data/Programirane/Java/Intellij/Fractals-V2/img/output/fractal30.png",
+  "lockScreenWallpaperPath": "/home/sj/Pictures/Wallpapers/fractal2.png",
   "lockPamExternallyManaged": false,
   "lockScreenVideoEnabled": false,
   "lockScreenVideoPath": "/mnt/data/tempVid/2023-10-13 (4).mkv",
-  "workspaceNameIcons": {
-    "2": {
-      "type": "icon",
-      "value": "data_object"
-    }
-  },
   "configProfilePickerView": "carousel",
-  "matugenScheme": "scheme-vibrant",
-  "avatarRing": "primary",
+  "matugenScheme": "scheme-tonal-spot",
+  "avatarRing": "none",
   "useAutoLocation": true,
   "weatherProviders": [
     {
@@ -1014,5 +1026,25 @@
       "row": 4
     }
   ],
-  "calendarBackend": "auto"
+  "calendarBackend": "auto",
+  "batteryAutoPowerSaver": true,
+  "acProfileName": "2",
+  "batteryProfileName": "1",
+  "batteryCriticalNotificationType": 1,
+  "batteryNotifyLow": true,
+  "batteryLowNotificationType": 0,
+  "batteryLowThreshold": 20,
+  "batteryNotifyChargeLimit": true,
+  "batteryScaleToChargeLimit": false,
+  "batteryChargeLimit": 100,
+  "barInsetPaddingSyncAll": false,
+  "widgetColorMode": "default",
+  "m3ElevationEnabled": true,
+  "m3ElevationIntensity": 5,
+  "m3ElevationLightDirection": "bottom",
+  "m3ElevationOpacity": 19,
+  "osdKeyboardLayoutEnabled": true,
+  "osdPositionOverrides": {},
+  "osdWorkspaceEnabled": false,
+  "osdPowerProfileEnabled": true
 }
