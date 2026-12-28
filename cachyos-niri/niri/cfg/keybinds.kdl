@@ -621,4 +621,5 @@ binds {
     Mod+Ctrl+Shift+A { move-workspace-up; }
     Mod+Ctrl+Shift+S { move-workspace-down; }
     Mod+0 { focus-workspace "Spotify"; }
+    Print { screenshot; }
 }
