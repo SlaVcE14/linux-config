@@ -54,7 +54,7 @@ binds {
     Mod+7 { focus-workspace 7; }
     Mod+8 { focus-workspace 8; }
     Mod+9 { focus-workspace 9; }
-    Mod+0 { focus-workspace 10; }
+    Mod+0 { focus-workspace "Spotify"; }
     // Mod+Ctrl+Down { move-column-to-workspace-down; }
     // Mod+Ctrl+I { move-column-to-workspace-up; }
     // Mod+Ctrl+U { move-column-to-workspace-down; }
@@ -72,7 +72,7 @@ binds {
     Mod+Shift+7 { move-column-to-workspace 7; }
     Mod+Shift+8 { move-column-to-workspace 8; }
     Mod+Shift+9 { move-column-to-workspace 9; }
-    Mod+Shift+0 { move-column-to-workspace 10; }
+    Mod+Shift+0 { move-column-to-workspace "Spotify"; }
     Mod+Shift+Alt+Down { move-workspace-to-monitor-down; }
     Mod+Shift+Alt+H { move-workspace-to-monitor-left; }
     Mod+Shift+Alt+J { move-workspace-to-monitor-down; }
