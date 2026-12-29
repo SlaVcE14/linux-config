@@ -23,8 +23,8 @@
           "workspaceIndicatorStyle": "expressive",
           "workspaceIndicatorCompact": false,
           "workspaceIndicatorRoundness": -1,
-          "showWorkspaceIndex": true,
-          "showWorkspaceName": false,
+          "showWorkspaceIndex": false,
+          "showWorkspaceName": true,
           "showWorkspaceApps": false,
           "showOccupiedWorkspacesOnly": false,
           "showSpecialWorkspaces": false,
@@ -76,28 +76,7 @@
           "separator": "separate"
         },
         "notificationButton",
-        {
-          "id": "battery",
-          "enabled": true,
-          "showBatteryPercent": true,
-          "batteryDevices": [
-            {
-              "id": "system",
-              "on": true,
-              "lowOnly": false
-            }
-          ],
-          "showBatteryPercentOnlyOnBattery": false,
-          "showBatteryTime": false,
-          "showBatteryPowerCharging": false,
-          "showBatteryPowerDischarging": false,
-          "batteryStyle": "solid",
-          "batteryDirection": "horizontal"
-        },
-        {
-          "id": "dankKDEConnect",
-          "enabled": true
-        },
+        "battery",
         {
           "id": "controlCenterButton",
           "enabled": true,
@@ -113,10 +92,10 @@
       ],
       "spacing": 4,
       "innerPadding": 2,
-      "barInsetPadding": 4,
+      "barInsetPadding": -1,
       "barLengthPadding": 0,
       "barLengthMode": "full",
-      "barLengthPercent": 90,
+      "barLengthPercent": 80,
       "bottomGap": 0,
       "attachToScreenEdge": false,
       "followInterfaceStyle": true,
@@ -127,18 +106,18 @@
       "widgetTransparency": 1,
       "squareCorners": false,
       "noBackground": false,
-      "widgetStyle": "segments",
+      "widgetStyle": "pills",
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
       "widgetPadding": 8,
       "batteryColorMode": "lowcharging",
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
-      "gothCornerRadiusValue": 32,
+      "gothCornerRadiusValue": 12,
       "connectedPopouts": false,
       "borderEnabled": false,
       "borderColor": "surfaceText",
-      "borderOpacity": 0.47,
+      "borderOpacity": 1,
       "borderThickness": 1,
       "widgetOutlineEnabled": false,
       "widgetOutlineColor": "primary",
@@ -182,8 +161,7 @@
       "islandFloating": false,
       "islandPlacement": "free",
       "islandRouteMedia": "island",
-      "islandRoutePowerMenu": "follow",
-      "island": false
+      "islandRoutePowerMenu": "follow"
     },
     {
       "id": "dot1798492056128",
@@ -332,7 +310,7 @@
     }
   ],
   "osdAlwaysShowValue": true,
-  "osdMediaPlaybackEnabled": true,
+  "osdMediaPlaybackEnabled": false,
   "currentThemeName": "dynamic",
   "currentThemeCategory": "dynamic",
   "matugenSpec": "2025",
@@ -1044,13 +1022,13 @@
   "barInsetPaddingSyncAll": false,
   "widgetColorMode": "default",
   "m3ElevationEnabled": true,
-  "m3ElevationIntensity": 5,
-  "m3ElevationLightDirection": "bottom",
-  "m3ElevationOpacity": 19,
-  "osdKeyboardLayoutEnabled": true,
+  "m3ElevationIntensity": 12,
+  "m3ElevationLightDirection": "top",
+  "m3ElevationOpacity": 30,
+  "osdKeyboardLayoutEnabled": false,
   "osdPositionOverrides": {},
   "osdWorkspaceEnabled": false,
-  "osdPowerProfileEnabled": true,
+  "osdPowerProfileEnabled": false,
   "lockBeforeSuspend": true,
   "acLockTimeout": 600,
   "acMonitorTimeout": 120,
@@ -1065,11 +1043,17 @@
     "restart",
     "hibernate"
   ],
-  "powerMenuFirmwareSetup": true,
+  "powerMenuFirmwareSetup": false,
   "niriLayoutGapsOverride": -1,
   "interfaceStyle": "expressive",
   "blurLayerOutlineOpacity": 0,
   "blurBorderEnabled": false,
   "radiusStrength": 45,
-  "desktopWidgetInstances": []
+  "desktopWidgetInstances": [],
+  "workspaceNameIcons": {},
+  "batterySuspendTimeout": 600,
+  "batteryPostLockMonitorTimeout": 30,
+  "batteryMonitorTimeout": 120,
+  "batteryLockTimeout": 600,
+  "compositorAnimationPreset": "dms"
 }

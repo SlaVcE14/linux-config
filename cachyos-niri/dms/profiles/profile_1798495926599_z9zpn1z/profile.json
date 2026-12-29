@@ -858,7 +858,18 @@
       "dms_settings_search": {
         "trigger": "?"
       }
-    }
+    },
+    "powerMenuActions": [
+      "reboot",
+      "logout",
+      "poweroff",
+      "lock",
+      "suspend",
+      "restart",
+      "hibernate"
+    ],
+    "powerMenuDefaultAction": "suspend",
+    "powerMenuGridLayout": true
   },
   "session": {
     "materialWallpapers": {},
@@ -994,5 +1005,12 @@
   "thumbnail": "",
   "thumbnailUpdated": 0,
   "created": 1798495935985,
-  "pluginSettings": {}
+  "pluginSettings": {
+    "dankKDEConnect": {
+      "enabled": true,
+      "selectedDeviceId": "3898cd6715604911a95ce6330d98796e",
+      "preferredDeviceId": "",
+      "scanSubdirectories": false
+    }
+  }
 }
