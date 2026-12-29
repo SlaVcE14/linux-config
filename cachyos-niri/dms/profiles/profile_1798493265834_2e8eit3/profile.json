@@ -15,7 +15,8 @@
     "currentThemeName": "dynamic",
     "currentThemeCategory": "dynamic",
     "matugenSpec": "2025",
-    "lockScreenWallpaperPath": "/home/sj/Pictures/Wallpapers/fractal2.png"
+    "lockScreenWallpaperPath": "/home/sj/Pictures/Wallpapers/fractal2.png",
+    "radiusStrength": 45
   },
   "session": {
     "materialWallpapers": {},

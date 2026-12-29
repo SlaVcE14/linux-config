@@ -95,6 +95,10 @@
           "batteryDirection": "horizontal"
         },
         {
+          "id": "dankKDEConnect",
+          "enabled": true
+        },
+        {
           "id": "controlCenterButton",
           "enabled": true,
           "showAudioPercent": false,
@@ -1061,5 +1065,11 @@
     "restart",
     "hibernate"
   ],
-  "powerMenuFirmwareSetup": true
+  "powerMenuFirmwareSetup": true,
+  "niriLayoutGapsOverride": -1,
+  "interfaceStyle": "expressive",
+  "blurLayerOutlineOpacity": 0,
+  "blurBorderEnabled": false,
+  "radiusStrength": 45,
+  "desktopWidgetInstances": []
 }
