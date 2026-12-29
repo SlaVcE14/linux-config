@@ -1046,5 +1046,20 @@
   "osdKeyboardLayoutEnabled": true,
   "osdPositionOverrides": {},
   "osdWorkspaceEnabled": false,
-  "osdPowerProfileEnabled": true
+  "osdPowerProfileEnabled": true,
+  "lockBeforeSuspend": true,
+  "acLockTimeout": 600,
+  "acMonitorTimeout": 120,
+  "powerMenuGridLayout": true,
+  "powerMenuDefaultAction": "suspend",
+  "powerMenuActions": [
+    "reboot",
+    "logout",
+    "poweroff",
+    "lock",
+    "suspend",
+    "restart",
+    "hibernate"
+  ],
+  "powerMenuFirmwareSetup": true
 }
