@@ -76,6 +76,10 @@
           "separator": "separate"
         },
         "notificationButton",
+        {
+          "id": "dankKDEConnect",
+          "enabled": true
+        },
         "battery",
         {
           "id": "controlCenterButton",
