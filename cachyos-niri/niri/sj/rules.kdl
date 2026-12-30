@@ -12,4 +12,6 @@ window-rule {
 
 window-rule { match app-id=r"discord"; open-maximized true; open-on-workspace "3"; }
 
+window-rule { match app-id=r"Spotify"; open-maximized true; open-on-workspace "Spotify"; }
+
 window-rule { match app-id=r"zen" title=r"Picture-in-Picture"; default-floating-position x=10 y=10 relative-to="top-right"; open-floating true; }

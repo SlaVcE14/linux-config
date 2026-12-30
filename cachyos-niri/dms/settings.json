@@ -310,7 +310,7 @@
     }
   ],
   "osdAlwaysShowValue": true,
-  "osdMediaPlaybackEnabled": false,
+  "osdMediaPlaybackEnabled": true,
   "currentThemeName": "dynamic",
   "currentThemeCategory": "dynamic",
   "matugenSpec": "2025",
@@ -327,7 +327,7 @@
           }
         ],
         "syncPositionAcrossScreens": true,
-        "style": "expressive",
+        "style": "overlap",
         "transparency": 0,
         "weight": 0,
         "twoTone": true,
@@ -336,7 +336,7 @@
         "showAnalogNumbers": false,
         "showAnalogSeconds": true,
         "autoPosition": false,
-        "colorMode": "default",
+        "colorMode": "primary",
         "customColor": "#ffffff"
       }
     },
@@ -518,7 +518,7 @@
           }
         ],
         "syncPositionAcrossScreens": true,
-        "style": "expressive",
+        "style": "overlap",
         "transparency": 0,
         "weight": 0,
         "twoTone": true,
@@ -527,7 +527,7 @@
         "showAnalogNumbers": false,
         "showAnalogSeconds": true,
         "autoPosition": false,
-        "colorMode": "default",
+        "colorMode": "primary",
         "customColor": "#ffffff"
       }
     },
@@ -863,7 +863,8 @@
       "w": 3.5,
       "h": 1,
       "col": 3.5,
-      "row": 4
+      "row": 4,
+      "mountPath": "/"
     },
     {
       "id": "doNotDisturb",
@@ -1025,10 +1026,10 @@
   "m3ElevationIntensity": 12,
   "m3ElevationLightDirection": "top",
   "m3ElevationOpacity": 30,
-  "osdKeyboardLayoutEnabled": false,
+  "osdKeyboardLayoutEnabled": true,
   "osdPositionOverrides": {},
   "osdWorkspaceEnabled": false,
-  "osdPowerProfileEnabled": false,
+  "osdPowerProfileEnabled": true,
   "lockBeforeSuspend": true,
   "acLockTimeout": 600,
   "acMonitorTimeout": 120,
@@ -1055,5 +1056,10 @@
   "batteryPostLockMonitorTimeout": 30,
   "batteryMonitorTimeout": 120,
   "batteryLockTimeout": 600,
-  "compositorAnimationPreset": "dms"
+  "compositorAnimationPreset": "dms",
+  "spotlightBarShowModeChips": false,
+  "clipboardClickToPaste": true,
+  "audioShowStreamDevices": false,
+  "notificationPopupPosition": 0,
+  "osdDoNotDisturbEnabled": true
 }
